@@ -90,7 +90,7 @@ Do NOT use this tool on networks without permission.
 ## 👨‍💻 Author
 
 Muhammed Riswan EP
-Pentest Intern
+(Pentest Intern)
 
 ---
 
